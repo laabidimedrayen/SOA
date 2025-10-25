@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cinema>
+    <film id="1">
+        <titre>Inception</titre>
+        <annee>2010</annee>
+        <genre>Science-Fiction</genre>
+        <realisateur>Christopher Nolan</realisateur>
+        <acteurs>
+            <acteur>Leonardo DiCaprio</acteur>
+            <acteur>Joseph Gordon-Levitt</acteur>
+        </acteurs>
+        <duree>148</duree>
+        <note>8.8</note>
+    </film>
+    <film id="2">
+        <titre>Interstellar</titre>
+        <annee>2014</annee>
+        <genre>Science-Fiction</genre>
+        <realisateur>Christopher Nolan</realisateur>
+        <acteurs>
+            <acteur>Matthew McConaughey</acteur>
+            <acteur>Anne Hathaway</acteur>
+        </acteurs>
+        <duree>169</duree>
+        <note>8.6</note>
+    </film>
+</cinema>
